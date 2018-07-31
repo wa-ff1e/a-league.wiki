@@ -58,6 +58,6 @@ Game size: Min. 4v4 Max. 10v10
 
 1. Each team will take five penalties each. If no team makes a penalty/the scores are level, it goes to a sudden death, meaning first scored penalty wins.
 2. The player who was goalkeeping when the whistle blew for penalties must be the goalkeeper for the shootout.
-3. Selected players can only take 1 penalty. Penalty kickers are taken by the other given to them by their individual coach.
+3. 1 player from each team will take 2 penalties in the case that it is a 4v4. If the game is a 5v5+, then this rule is void.
 4. Players that were booked with a red card can not take penalty kicks.
 5. If the ball rebounds from the post or goalkeeper, the kicker can not try again.
