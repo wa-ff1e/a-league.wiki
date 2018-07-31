@@ -1,6 +1,6 @@
 ##  Game Requirements
 
-Game size: Min. 5v5, Max. 10v10
+Game size: Min. 4v4 Max. 10v10
 
 1. Teams are expected to come to matches 20 minutes early for training and organizing matches. The same goes for A-League officials. 
 2. If a team fails to reach 5 players before 5 minutes after kick-off, then said team will have to forfeit the match.
